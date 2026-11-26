@@ -1,0 +1,66 @@
+name: civil_mentor_ai
+description: AI Powered Civil Engineering Learning App
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  http: ^1.5.0
+
+  # Markdown
+  flutter_markdown: ^0.7.7+1
+
+  # Camera
+  image_picker: ^1.2.0
+
+  # Crop Images
+  image_cropper: ^8.0.2
+
+  # OCR
+  google_mlkit_text_recognition: ^0.15.0
+
+  # Text To Speech
+  flutter_tts: ^4.2.3
+
+  # Local Storage
+  shared_preferences: ^2.5.3
+
+  # Fonts
+  google_fonts: ^6.3.2
+
+  # SVG
+  flutter_svg: ^2.2.0
+
+  # Animations
+  lottie: ^3.3.2
+
+  # JSON
+  json_annotation: ^4.9.0
+
+  # File Paths
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
